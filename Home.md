@@ -1,6 +1,6 @@
 **Welcome to the EECS2311Group5 wiki!**
 
-Contributors: Ali Saheb, Davyd Zinkiv, Dwumah Anokye, Walid AlDari.
+Made by Software Engineering Students at Lassonde School of Engineering (York University).
 
 **Vision Statement**
 
