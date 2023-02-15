@@ -16,7 +16,7 @@ YULookUp will also contain an important aspect of User Profiles allowing tailore
 
 In the Iteration 1 prototype of the project, features mentioned above such as course lookup methods and a GPA calculator would be available for use. In future versions of the program, more tailored features such as yearly schedule builders that organize the courses the user has to take per year based on what they have taken so far, and an optimized platform to connect with Advisors.
 
-YULookUp will also help students to connect with advisors. The current solution uses QLess to book a zoom appointment with an advisor. As developers of this system, we want to reduce friction in the course enrollment process. Consequently, YULookUp packages everything in one place
+YULookUp will also help students to connect with advisors. The current solution uses QLess to book a zoom appointment with an advisor. As developers of this system, we want to reduce friction in the course enrollment process. Consequently, YULookUp packages everything in one place.
 
 The program will not only be used by students, but by advisors as well. Which is why one of the program’s vital features is the ability to export saved data the user has inputted, in order for an advisor to validate and help the students with more personal matters.
 
