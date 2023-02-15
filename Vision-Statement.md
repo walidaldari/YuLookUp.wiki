@@ -1,5 +1,3 @@
-**Welcome to the YULookUp wiki!**
-
 York University Look Up (YuLookUp) is a Java-based application used to facilitate course referencing and student record-keeping. It will be used primarily by students to easily find course details.
 
 The primary function of the tool is to serve as an easy-to-navigate course lookup. Similar to the current York University Courses website, YuLookUp will allow users to find course descriptions based on department, year level and course codes. 
@@ -12,7 +10,7 @@ YuLookUp will also contain an important aspect of User Profiles allowing tailore
 
 In the Iteration 1 prototype of the project, features mentioned above such as course lookup methods and a GPA calculator would be available for use. In future versions of the program, more tailored features such as yearly schedule builders that organise the courses the user has to take per year based on what they have taken so far, and an optimised platform to connect with Advisors.
 
-YuLookUp will also help students to connect with advisors. The current solution uses Qless to book a zoom appointment with an advisor. As developers of this system, we want to reduce friction in the course enrollment process. Consequently, YuLookUp packages everything in one place
+YuLookUp will also help students to connect with advisors. The current solution uses Qless to book a zoom appointment with an advisor. As developers of this system, we want to reduce friction in the course enrollment process. Consequently, YuLookUp packages everything in one place.
 
 The program will not only be used by students, but by advisors as well. Which is why one of the program’s vital features is the ability to export saved data the user has inputted, in order for an advisor to validate and help the students with more personal matters.
 
