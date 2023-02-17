@@ -1,7 +1,34 @@
 ## Initial Setup
-It is recommended to install Intellij IDEA to run this program
+It is recommended to install Intellij IDEA to run this program, however it still runs through Eclipse.
 
-## Setting up the Program
+## Setting Up the Program (Through Eclipse)
+-> Head to the github master branch page of the project and download the zip file
+<img width="1436" alt="Screenshot 2023-02-16 at 7 21 15 PM" src="https://user-images.githubusercontent.com/78936295/219519128-66b172f8-4482-44cc-86ca-b0360d62b753.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 21 22 PM" src="https://user-images.githubusercontent.com/78936295/219519131-266bc8d2-fe36-4a8c-a42f-f14e7e650aed.png">
+-> Head to the location of the downloaded file and unzip it
+<img width="1440" alt="Screenshot 2023-02-16 at 7 21 54 PM" src="https://user-images.githubusercontent.com/78936295/219519132-20d2b6f7-ca8c-40db-97a6-c0c5d31b6ba8.png">
+<img width="1436" alt="Screenshot 2023-02-16 at 7 22 03 PM" src="https://user-images.githubusercontent.com/78936295/219519133-4d1fe1bc-8db3-4265-bc60-ea258f73b31c.png">
+
+
+-> Open Eclipse IDE, and select "Import Projects"
+<img width="1440" alt="Screenshot 2023-02-16 at 7 50 48 PM" src="https://user-images.githubusercontent.com/78936295/219522217-a7363375-78de-475a-82ab-0f5f88026380.png">
+-> Select the "Import Gradle Option"
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 07 PM" src="https://user-images.githubusercontent.com/78936295/219522219-75af0675-bdf0-4020-a8da-20b31a413346.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 14 PM" src="https://user-images.githubusercontent.com/78936295/219522220-8d6f52c2-e2de-4e74-a42b-7b86bc0c6ac7.png">
+-> Follow the import wizard, and import the "Project" subfolder within the unzipped file.
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 21 PM" src="https://user-images.githubusercontent.com/78936295/219522222-5fe9725a-4aed-4947-96b6-d7c0dd3ce08c.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 29 PM" src="https://user-images.githubusercontent.com/78936295/219522223-75a5761b-2230-45d9-b68e-853e37b28521.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 41 PM" src="https://user-images.githubusercontent.com/78936295/219522227-65678e07-fbeb-44a0-8207-6a6d23f33b84.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 51 49 PM" src="https://user-images.githubusercontent.com/78936295/219522230-1124d6b6-2cfa-4175-b0e2-ecefb011f641.png">
+-> Eclipse should have set up the Gradle dependencies by now.
+-> Select the "Gradle Tasks" Menu, and head to YuLookUp>Application>run
+<img width="1440" alt="Screenshot 2023-02-16 at 7 52 07 PM" src="https://user-images.githubusercontent.com/78936295/219522232-7c3bbe7d-a68d-464b-b9ea-17e86fdc6b73.png">
+<img width="1439" alt="Screenshot 2023-02-16 at 7 52 14 PM" src="https://user-images.githubusercontent.com/78936295/219522234-483e9918-85e1-44f5-853b-6e54b29003ae.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 52 21 PM" src="https://user-images.githubusercontent.com/78936295/219522236-811b01af-a6b8-4760-ac39-a0a5845cf743.png">
+<img width="1440" alt="Screenshot 2023-02-16 at 7 52 29 PM" src="https://user-images.githubusercontent.com/78936295/219522239-c9e5d097-7b83-4bfa-99a9-bde92c6426fc.png">
+
+
+## Setting up the Program (Through Intellij)
 -> Head to the github master branch page of the project and download the zip file
 <img width="1436" alt="Screenshot 2023-02-16 at 7 21 15 PM" src="https://user-images.githubusercontent.com/78936295/219519128-66b172f8-4482-44cc-86ca-b0360d62b753.png">
 <img width="1440" alt="Screenshot 2023-02-16 at 7 21 22 PM" src="https://user-images.githubusercontent.com/78936295/219519131-266bc8d2-fe36-4a8c-a42f-f14e7e650aed.png">
