@@ -2,7 +2,7 @@
 
 Made by Software Engineering Students at Lassonde School of Engineering (York University).
 
-**Vision Statement**
+## **Vision Statement**
 
 York University Look Up (YULookUp) is a Java-based application used to facilitate course referencing and student record-keeping. It will be used primarily by students to easily find course details.
 
