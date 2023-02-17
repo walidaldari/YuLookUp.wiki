@@ -24,4 +24,4 @@ The use of this program would be a huge milestone for improving a student’s or
 
 The project’s success will be measured through a user satisfaction survey. Given that the program is focused on decreasing the amount of time it takes to access course information, if the amount of time the students’ take to look up courses has decreased then our program is succeeding. Finally, If the users prefer to utilize the program over the current basic option offered by the university then another successful milestone has been crossed.
 
-[Links](https://github.com/walido2001/EECS2311Group5/wiki/Links)
+[Iteration Links](https://github.com/walido2001/EECS2311Group5/wiki/Iteration-Links)
