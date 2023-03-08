@@ -3,7 +3,7 @@
 ### New Features:
 -> Added the ability to filter course search results (Big User Story: Filterable Lists) <br />
 -> Added the schedule builder (Big User Story: Yearly Schedule Planner) <br />
--> Added a default user profile (Big User Story: User Profile) <br />
+-> Added a default user profile (Big User Story: Academic Standing) <br />
 -> Added a local mySQL database storing course data (Database Integration) <br />
 
 ### Modifications: 
