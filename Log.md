@@ -1,0 +1,1 @@
+[Click here to head to log file](https://github.com/walido2001/EECS2311Group5/blob/master/Project/src/Log/log.txt)
