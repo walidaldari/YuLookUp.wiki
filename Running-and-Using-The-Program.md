@@ -1,5 +1,6 @@
 ## Initial Setup
 It is recommended to install Intellij IDEA to run this program, however it still runs through Eclipse.
+Please make sure you have mySQL installed. 
 
 ## Setting Up the Program (Through Eclipse)
 -> Head to the github master branch page of the project and download the zip file
@@ -8,6 +9,11 @@ It is recommended to install Intellij IDEA to run this program, however it still
 -> Head to the location of the downloaded file and unzip it
 <img width="1440" alt="Screenshot 2023-02-16 at 7 21 54 PM" src="https://user-images.githubusercontent.com/78936295/219519132-20d2b6f7-ca8c-40db-97a6-c0c5d31b6ba8.png">
 <img width="1436" alt="Screenshot 2023-02-16 at 7 22 03 PM" src="https://user-images.githubusercontent.com/78936295/219519133-4d1fe1bc-8db3-4265-bc60-ea258f73b31c.png">
+
+## Database setup
+-> The database is automatically created when the project is run, or when the tests are run. 
+-> In order to ensure that the database is created quickly, you need to head to src/main/Java/Business.Logic.Layer/Constants, and modify the USERNAME and PASSWORD variables to match your mysql setup's username and password. 
+<img width="1676" alt="Screenshot 2023-03-10 at 9 38 54 AM" src="https://user-images.githubusercontent.com/78936295/224343986-84e9d987-1a70-4126-9932-6836136f31af.png">
 
 
 -> Open Eclipse IDE, and select "Import Projects"
