@@ -1,4 +1,3 @@
-# Features added in every iteration
 ## Iteration 2
 ### New Features
 -> Added the ability to filter course search results (Big User Story: Filterable Lists) <br />
