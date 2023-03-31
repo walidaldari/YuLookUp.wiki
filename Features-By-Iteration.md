@@ -10,3 +10,13 @@
 -> Added 2 more majors to the Majors List View feature (Big User Story: Majors List) <br />
 -> Improved the UI of GPA calculator feature (Big User Story: GPA Calculator) <br />
 -> Improved the ability to add multiple courses  to calculate the GPA (Big User Story: GPA Calculator) <br />
+
+## Iteration 3
+### New Features
+-> Added UserProfile functionality <br />
+-> Added UserProfile Import/Export functionality <br />
+
+### Modifications
+-> GPA Calculator bug fixes <br />
+-> Schedule view bug fixes <br />
+-> Issue resolving <br />
